@@ -8,4 +8,7 @@ Make changes on dev branch. Branch master only for working code.
 To switch branches
 git checkout -b master (or dev)
 
+Generak settings
+tnt_backend / tnt_backend / settings.py
 
+Media directory defined in file above is where all output that should be directed to user externally from bose
