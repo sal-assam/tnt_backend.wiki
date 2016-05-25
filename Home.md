@@ -13,6 +13,6 @@ tnt_backend / tnt_backend / settings.py
 
 Media directory defined in file above is where all output that should be directed to user externally from bose
 
-** Webserver settings **
+**Webserver settings**
 See
-/ home / tntweb / installed / nginx / sites-enabled / tnt_backend
+/home/tntweb/installed/nginx/sites-enabled/tnt_backend
